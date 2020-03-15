@@ -1,0 +1,1 @@
+## ¡Bienvenido a la wiki del juego Datos Party 1!
