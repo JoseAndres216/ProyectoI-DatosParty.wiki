@@ -1,0 +1,1 @@
+Durante el desarollo de la solución del problema, se implementaron diferentes algorimos, a continuación se describen los más importantes:
