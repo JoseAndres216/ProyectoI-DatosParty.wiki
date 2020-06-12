@@ -19,6 +19,9 @@ Luego de esto fue un simple pero minucioso trabajo de calculos de los ejes X y Y
 ![minigames](https://user-images.githubusercontent.com/49073376/84534059-838fa800-aca6-11ea-87f4-15c16d75c447.png)
 La metodología adoptada para el desarrollo de los minijuegos se basó en el uso un controller para el manejo de un archivo .fxml por minijuego, permitiendo así el uso de una interfáz gráfica diferente en cada minijuego.
 A partir de esto se puede denotar una sequencia a grandes rasgos dentro de la codificación de cada controller, ya que es posible apreciar la existencia de métodos con un mismo objetivo en cada clase controller.
+
 Llegado a este punto, cabe mencionar que se procuró el desarrollo de minijuegos basados en la suerte y la interacción repetitiva con una tecla por juegador, por lo que resulta comprensible que todos los minijuegos siguieran la misma sequencia a nivel interno.
+
 Inicialmente cada minijuego es llamado mediante su método play(), que se encarga de establecer la lista de jugadores que participarán en el minijuego, luego de esto cada minijuego posee un método que se encarga de realizar acciones específicas para cada minijuego (este no entra dentro de la sequencia mencionada), tales como asignaciones de variables, declaraciones de métodos para el funcionamiento de botones, etc.
+
 Posterior a ello los jugadores pueden jugar por turnos, y cada vez que un juegador juega se llama a un método isNextplayer() que se encarga de verificar si queda algún jugador pendiente de jugar, si es así, entonces el jugador o jugadores restantes podrán efectuar su turno, de lo contrario (si ya no faltan jugadores por jugar), se efectúa el método finishGame(), encargado de recopilar los datos de variables modificadas durante el turno de cada jugador y evaluar las decisiones para posteriormente asignar puntos de 1 a 4 para cada jugador, siendo 4 la máxima puntucion y la opción que permitirá al jugador ganar mas monedas.
