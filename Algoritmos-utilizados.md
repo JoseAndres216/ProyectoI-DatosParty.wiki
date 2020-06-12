@@ -13,6 +13,8 @@ A partir de la creación de este excelId se indexaron las casillas a la hora de 
 Luego de esto fue un simple pero minucioso trabajo de calculos de los ejes X y Y del canvas de la ventana para lograr la correcta representación gráfica del tablero (código en la imagen anterior).
 
 ### Busqueda de posibles caminos en el tablero:
+![carbon (2)](https://user-images.githubusercontent.com/42503164/84539148-1da81e00-acb0-11ea-96c3-5e5806e95d29.png)
+
 
 
 ### Metodología de minijuegos:
