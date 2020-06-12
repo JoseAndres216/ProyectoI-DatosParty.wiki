@@ -1,7 +1,7 @@
 Durante el desarollo de la solución del problema, se implementaron diferentes algorimos, a continuación se describen los más importantes:
 
 ### Generacion de las fases:
-![phaseGenerator](https://user-images.githubusercontent.com/42503164/84539410-927b5800-acb0-11ea-9699-2b0e2ae2ea17.png)
+![phaseGenerator](https://user-images.githubusercontent.com/42503164/84539410-927b5800-acb0-11ea-9699-2b0e2ae2ea17.png) Para la generación de las fases, se utilizó el método llamado generatePhase en la clase "Phase", el cual recibe como parámetros la cantidad de casillas de cada color que habrá que insertar a la lista, el método consiste de un while, dentro del cual se genera un número random con un valor entre 0 y 3 y mediante un switch se determina la casilla a insertar, además se lleva un control de la cantidad restante de casillas de cada color. La condición de parada de while es cuando ya no hayan casillas restantes por insertar a la fase. Un detalle importante a considerar es el hecho de que la lista de la fase ("phaseList") no siempre será el mismo tipo de lista, sin embargo, mediante el polimorfismo se logró tratar a todas las diferentes listas como una misma. El método es de tipo void, pues toda la generación se realiza dentro de la referencia de la lista, la cual es previamente inicializada en el constructor de la clase.
 
 
 ### Generación del tablero:
