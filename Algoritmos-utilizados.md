@@ -26,6 +26,24 @@ A partir de la creación de este excelId se indexaron las casillas a la hora de 
 Luego de esto fue un simple pero minucioso trabajo de calculos de los ejes X y Y del canvas de la ventana para lograr la correcta representación gráfica del tablero (código en la imagen anterior).
 
 ### Busqueda de posibles caminos en el tablero:
+El algoritmo encargado sigue el siguiente patrón:
+
+1.Si el jugador está en la fase A, B o C, entonces:
+     * Caso 1: la cantidad de casillas por delante del jugador es mayor o igual a las disponibles para moverse: en este caso se 
+     determina aritméticamente el indice de la casilla posible y mediante el indice y la lista de la fase, se inserta la 
+     casilla en la lista de posibles.
+
+     * Caso 2: la cantidad de casillas por delante del jugador es menor a las disponibles, es decir, el resultado no podrá
+          estar dentro de la fase, en este caso se posiciona el contador en el exit point de la fase, y la fase recorrida, 
+          será el tablero principal. Se restan las casillas disponibles a las que el jugador tenía por delante, pues deberá 
+          avanzar esas para seguir su camino.
+
+2.Si el jugador estaba en la fase principal, fase D, o fue enviado a la fase principal mediante el caso 2:
+     *Se toma la casilla en la posición i, y se evalúa:
+          *Si
+
+
+
 ![carbon (2)](https://user-images.githubusercontent.com/42503164/84539148-1da81e00-acb0-11ea-96c3-5e5806e95d29.png)
 
 
