@@ -5,8 +5,18 @@ Durante el desarollo de la solución del problema, se implementaron diferentes a
 
 
 ### Generación del tablero:
-![generatable](https://user-images.githubusercontent.com/42503164/84539878-83e17080-acb1-11ea-88b0-6d3738b7a218.png)
+ Al implementar la generación del tablero, fue importante la implementación de la estrategia "divide and conquer", al separar el problema en sub problemas, el primero fue determinar la forma del tablero, para ello, se diseñó un prototipo de tablero, con la cantidad justa de casillas, así como la posición que ocuparía cada una en el mismo, además se determinó un número que identifica a cada casilla, el cual es fundamental para demás partes del juego, las cuales se explicarán más adelante, el prototipo final es el siguiente:  
+![disenoTablero](https://user-images.githubusercontent.com/42503164/84540864-7cbb6200-acb3-11ea-89e7-9d1f8f7e4f9d.png)
 
+Luego se implementó el siguiente algoritmo, para generar el tablero principal, este está divido en dos métodos en la clase Table, el primero, getRandomBox(), retorna una casilla de color aleatorio.
+
+Con respecto al método generateTable(), está encargado de generar el tablero principal (el cual es una fase, con la diferencia de que la lista se le da vacía y se llena mediante este método y no el "generatePhase", pues tiene consideraciones especiales) que como se aprecia en el prototipo presentado anteriormente, cuenta con 36 casillas, teniendo en consideración especial, las posiciones 2, 11 y 20, pues en ellas, se debe insertar una casilla de tipo intersección, la cual permite desviarse en el tablero a través de las fases. En las demás posiciones se insertará una casilla random, con el metodo getRandomBox(), anteriormente explicado.
+
+Finalmente, se realiza la configuración de las fases ya inicializadas anteriormente, dandole a cada fase la instrucción de generar sus respectivas listas, pasando como parámetros la candidad y color de las casillas correspondientes. Además de la asignación de un "exit point", que corresponde al número de la casilla en la cual el camino de la fase se intersecciona con el tablero principal, este número se determinó mediante el prototipo del tablero de juego. Es importante como se configura la fase D con un boolean con valor true, esto porque la fase D debe ser identificada como una fase independiente y ya que no tiene conexión con el tablero principal, por eso el valor de -1 en el "exit point".
+
+![carbon (4)](https://user-images.githubusercontent.com/42503164/84541047-ce63ec80-acb3-11ea-8c86-065d75608e0d.png)
+
+ 
 
 
 ### Representación gráfica del tablero:
