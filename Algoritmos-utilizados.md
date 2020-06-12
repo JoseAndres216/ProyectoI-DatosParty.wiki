@@ -1,6 +1,7 @@
 Durante el desarollo de la solución del problema, se implementaron diferentes algorimos, a continuación se describen los más importantes:
 
 ### Generacion de las fases:
+![phaseGenerator](https://user-images.githubusercontent.com/42503164/84539410-927b5800-acb0-11ea-9699-2b0e2ae2ea17.png)
 
 
 ### Generación del tablero:
