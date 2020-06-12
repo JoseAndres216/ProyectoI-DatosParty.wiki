@@ -17,3 +17,4 @@ Luego de esto fue un simple pero minucioso trabajo de calculos de los ejes X y Y
 
 ### Metodología de minijuegos:
 
+
