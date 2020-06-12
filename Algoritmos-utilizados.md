@@ -5,6 +5,8 @@ Durante el desarollo de la solución del problema, se implementaron diferentes a
 
 
 ### Generación del tablero:
+![generatable](https://user-images.githubusercontent.com/42503164/84539878-83e17080-acb1-11ea-88b0-6d3738b7a218.png)
+
 
 
 ### Representación gráfica del tablero:
